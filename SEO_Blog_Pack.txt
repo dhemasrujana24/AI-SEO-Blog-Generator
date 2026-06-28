@@ -1,0 +1,84 @@
+PROJECT: AI SEO Blog Generator
+
+Business Name:
+Bean Bliss Cafe
+
+Industry:
+Cafe
+
+Target Keyword:
+Best Coffee Shop
+
+Location:
+Hyderabad
+
+=================================
+
+SEO TITLE
+
+Best Coffee Shop in Hyderabad:
+Why Bean Bliss Cafe is a Top Choice
+
+=================================
+
+META DESCRIPTION
+
+Looking for the best coffee shop in Hyderabad?
+Discover premium coffee, delicious snacks,
+and a welcoming atmosphere at Bean Bliss Cafe.
+
+=================================
+
+BLOG OUTLINE
+
+H1:
+Best Coffee Shop in Hyderabad
+
+H2:
+Why Choose Bean Bliss Cafe
+
+H2:
+Popular Coffee Selections
+
+H2:
+The Perfect Cafe Experience
+
+H3:
+Affordable Prices
+
+H3:
+Friendly Environment
+
+=================================
+
+CONTENT CLUSTERS
+
+1. Best Cafes for Students in Hyderabad
+
+2. Coffee Trends in 2026
+
+3. Benefits of Specialty Coffee
+
+4. How to Choose a Good Cafe
+
+5. Study-Friendly Cafes
+
+=================================
+
+INTERNAL LINKS
+
+- About Us
+- Menu
+- Contact
+- Offers
+- Testimonials
+
+=================================
+
+LOCAL SEO KEYWORDS
+
+- Best Coffee Shop in Hyderabad
+- Cafe in Hyderabad
+- Coffee Near Me
+- Student Cafe Hyderabad
+- Premium Coffee Hyderabad
